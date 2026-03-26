@@ -17,7 +17,7 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"dompurify": "~3.2.7"
+		"dompurify": "~3.3.3"
 	},
 	"devDependencies": {
 		"@rocket.chat/core-typings": "workspace:~",
@@ -55,7 +55,7 @@
 		"react-hook-form": "~7.45.4",
 		"react-i18next": "~13.2.2",
 		"react-virtuoso": "^4.12.0",
-		"storybook": "^8.6.14",
+		"storybook": "^10.3.3",
 		"storybook-dark-mode": "^4.0.2",
 		"typescript": "~5.9.3"
 	},
